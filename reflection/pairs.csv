@@ -1,0 +1,13 @@
+seed,checkpoint,unit,both_correct,oriented_only,folded_only,both_wrong,oriented_minus_folded_pp
+42,best,token,16413,2552,377,658,10.875
+42,best,sequence,265,969,43,723,46.300
+42,last,token,16436,2529,384,651,10.725
+42,last,sequence,280,954,48,718,45.300
+123,best,token,16400,2498,365,737,10.665
+123,best,sequence,245,957,40,758,45.850
+123,last,token,16461,2465,351,723,10.570
+123,last,sequence,261,965,46,728,45.950
+456,best,token,16132,2603,567,698,10.180
+456,best,sequence,236,864,56,844,40.400
+456,last,token,16378,2683,355,584,11.640
+456,last,sequence,262,1023,35,680,49.400
