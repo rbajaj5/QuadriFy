@@ -4,6 +4,12 @@ How well does a transformer trained to close five brackets in opening order hand
 
 **The original baseline labeled `rope` combines RoPE with a learned absolute position table.** The archived 74.64 percentage-point gap compares ALiBi with that hybrid. The fresh runs remove the table in a fourth arm, `rope_only`. ALiBi leads that control on all three seeds. See [what the model sees](PROVENANCE.md) and the [audit prompt](GROK.md).
 
+## Do orientation channels help?
+
+[See the six-model comparison and error maps](reflection/README.md). Across 18 new CPU runs, keeping the sign on two positional channels gave **94.33%** depth-10 closing accuracy, compared with **83.76%** after folding, **89.80%** for the square-root penalty alone and **93.56%** for ALiBi. The gain over ALiBi was small on three seeds. This experiment matches initial weights across all six models, including pure RoPE. It is separate from the earlier runs below.
+
+[Replay the predictions](reflection/README.md#check-the-numbers) · [Check the reflection calculation](reflection/TWIST.md)
+
 ## Fresh CPU training
 
 These 12 runs started from random weights and reused the original seeds and synthetic data generator. The first three rows repeat the original v1 setup. The fourth is a new control. Each run completed 20 epochs. The best depth-5 validation checkpoint was scored at depth 10.
